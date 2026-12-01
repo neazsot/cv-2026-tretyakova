@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Ragdoll,1.0,1.0,1.0,28.0,baseline
+Sphynx,0.9688,1.0,0.9841,31.0,baseline
+american_bulldog,0.8929,0.8929,0.8929,28.0,baseline
+boxer,0.9259,0.8929,0.9091,28.0,baseline
+macro,0.9469,0.9464,0.9465,115.0,baseline
+accuracy,0.9478,0.9478,0.9478,115.0,baseline
+Ragdoll,1.0,1.0,1.0,28.0,head_aug
+Sphynx,0.9688,1.0,0.9841,31.0,head_aug
+american_bulldog,0.8889,0.8571,0.8727,28.0,head_aug
+boxer,0.8929,0.8929,0.8929,28.0,head_aug
+macro,0.9376,0.9375,0.9374,115.0,head_aug
+accuracy,0.9391,0.9391,0.9391,115.0,head_aug
